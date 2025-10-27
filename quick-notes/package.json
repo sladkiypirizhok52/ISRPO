@@ -1,0 +1,27 @@
+
+quick-notes/
+│
+├─ package.json
+├─ extension.js
+└─ README.md
+
+{
+  "name": "quick-notes",
+  "displayName": "Quick Notes",
+  "description": "Простое расширение для создания заметок прямо в VS Code",
+  "version": "1.0.0",
+  "publisher": "user",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": ["onCommand:quicknotes.createNote"],
+  "main": "extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "quicknotes.createNote",
+        "title": "Создать заметку"
+      }
+    ]
+  }
+}
